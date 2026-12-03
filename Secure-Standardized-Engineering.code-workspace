@@ -12,8 +12,18 @@
         },
         "cSpell.words": [
             "chipset",
+            "CISA",
             "Codecademy",
+            "CSEO",
+            "DFCI",
             "fontawesome",
+            "HVCI",
+            "iDRAC",
+            "JTAG",
+            "MimiKatz",
+            "UART",
+            "UEFI",
+            "WHQL",
             "zensical"
         ],
         "editor.formatOnSave": true,
