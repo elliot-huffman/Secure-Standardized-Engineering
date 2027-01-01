@@ -16,8 +16,11 @@ Non-security code styles and design patterns are also included in each set of gu
 
 ## Credentials
 
-Why should you trust me? That is not for this site to go in-depth over, check out this one instead:
-<br>[https://elliot.huffman.me](https://elliot.huffman.me){:target="_blank"}
+Why should you trust me? That is not for this site to go in-depth over, check out these instead:
+<br>[Elliot's home on the internet](https://elliot.huffman.me){:target="_blank"}
+<br>[Elliot on LinkedIn](https://www.linkedin.com/in/elliot-huffman/){:target="_blank"}
+<br>[Elliot on GitHub](https://github.com/elliot-huffman){:target="_blank"}
+
 
 ## Navigation
 
