@@ -38,9 +38,9 @@ jobs:
 
             # Set up the Python runtime on the runner for use in subsequent steps.
             - name: Set up Python
-              uses: actions/setup-python@v6
+              uses: actions/setup-python@v7
               with:
-                  python-version: "3.14"
+                  python-version: "3.15"
 
             # Install the dependencies for building the documentation.
             - name: Install Dependencies
